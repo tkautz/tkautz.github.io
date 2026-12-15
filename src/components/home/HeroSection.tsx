@@ -134,15 +134,16 @@ export function HeroSection() {
             {/* Bio paragraphs */}
             <div className="space-y-5 text-muted-foreground text-lg leading-relaxed max-w-2xl">
               <p>
-                I study social and emotional skills, sometimes called noncognitive skills.
-                These are skills like perseverance and self-control that help people succeed
-                in education, employment, and life. My work looks at which skills matter,
-                how to measure them, and how schools and programs can improve them.
+                I lead teams that study how education and employment programs affect people’s lives.
+                Does coaching help people earn more? Does mentoring help students stay in college?
+                I work with public agencies, schools, and nonprofits to design studies and explain
+                what the results mean for their decisions.
               </p>
               <p>
-                I have worked on these questions for more than a decade. I design experiments,
-                build new measures, and analyze administrative data. Much of my job is leading
-                research teams and making findings useful for policymakers and practitioners.
+                I also study how we measure skills like perseverance and self-control. Two students
+                with similar skills may rate themselves differently if they compare themselves
+                with different peers. I use experiments and school records to test how much we
+                can learn from student surveys.
               </p>
             </div>
 

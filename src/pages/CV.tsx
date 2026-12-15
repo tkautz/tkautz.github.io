@@ -287,7 +287,7 @@ const cvSections: CVSection[] = [
       <div className="grid sm:grid-cols-3 gap-6 text-sm">
         <div>
           <h3 className="font-medium text-foreground mb-2">Computer Skills</h3>
-          <p className="text-muted-foreground">Stata, Python, R, Git, Mplus, MATLAB, Mathematica, LaTeX</p>
+          <p className="text-muted-foreground">Stata, R, Git, Mplus, MATLAB, Mathematica, LaTeX</p>
         </div>
         <div>
           <h3 className="font-medium text-foreground mb-2">Languages</h3>
